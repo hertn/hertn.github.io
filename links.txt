@@ -37,7 +37,7 @@ show: youtube
 button: GET
 DarkShed | https://hertn.github.io/darkshed/ | RAW photo editor | Photo editor | https://hertn.github.io/darkshed/icon.svg
 ChopPad | https://hertn.github.io/ChopPad-app/ | Pad sampler and beat maker | Beat maker | https://hertn.github.io/ChopPad-app/icon.png
-LiteTV | https://hertn.github.io/LiteTV/ | IPTV player for Android TV | IPTV player | https://hertn.github.io/LiteTV/icon.png
+LiteTV | https://hertn.github.io/LiteTV/ | IPTV player for Android TV and Mac | IPTV player | https://hertn.github.io/LiteTV/icon.png
 TVSnap | https://hertn.github.io/tvsnap/ | Android TV screenshots on Mac | Mac app | https://hertn.github.io/tvsnap/icon.png
 Nostalgia Desktop | https://hertn.github.io/nostalgia-desktop/ | Retro 2000s computer | Retro desktop | https://hertn.github.io/nostalgia-desktop/logo.svg
 Stremio Addon Order | https://hertn.github.io/stremio-addon-order/ | Reorder your Stremio addons | Stremio tool | https://hertn.github.io/stremio-addon-order/docs/icon.svg
