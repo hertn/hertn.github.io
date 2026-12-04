@@ -41,6 +41,7 @@ LiteTV | https://hertn.github.io/LiteTV/ | IPTV player for Android TV and Mac | 
 TVSnap | https://hertn.github.io/tvsnap/ | Android TV screenshots on Mac | Mac app | https://hertn.github.io/tvsnap/icon.png
 Nostalgia Desktop | https://hertn.github.io/nostalgia-desktop/ | Retro 2000s computer | Retro desktop | https://hertn.github.io/nostalgia-desktop/logo.svg
 Stremio Addon Order | https://hertn.github.io/stremio-addon-order/ | Reorder your Stremio addons | Stremio tool | https://hertn.github.io/stremio-addon-order/docs/icon.svg
+Apple Music Scripting | https://github.com/hertn/apple-music-scripting-skill | AI skill for safe Apple Music cleanups | AI skill | https://raw.githubusercontent.com/hertn/apple-music-scripting-skill/main/docs/icon.svg
 
 ## Stremio
 button: ADD
