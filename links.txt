@@ -18,7 +18,8 @@
 #   ## Top buttons       the round buttons under your intro (picture kofi = the Ko-fi logo)
 #   show: instagram      your Instagram profile with your latest posts
 #   show: youtube        your YouTube channels with their latest videos (channels are set in tools/latest.py)
-#   button: GET          a button with this word on every link in the section, like the App Store
+#   button: GET          a button with this word on every link in the section (or group), like the App Store
+#   ### Heading          a group with a small heading inside a tab (put its own button: line under it)
 
 ## Top buttons
 Contact me | https://ig.me/m/hertniks |  |  | mail
@@ -35,18 +36,23 @@ show: youtube
 
 ## Apps
 button: GET
+LiteTV | https://hertn.github.io/LiteTV/ | IPTV player for Android TV and Mac | IPTV player | https://hertn.github.io/LiteTV/icon.png
 DarkShed | https://hertn.github.io/darkshed/ | RAW photo editor | Photo editor | https://hertn.github.io/darkshed/icon.svg
 ChopPad | https://hertn.github.io/ChopPad-app/ | Pad sampler and beat maker | Beat maker | https://hertn.github.io/ChopPad-app/icon.png
-LiteTV | https://hertn.github.io/LiteTV/ | IPTV player for Android TV and Mac | IPTV player | https://hertn.github.io/LiteTV/icon.png
+Telly FM | https://hertn.github.io/telly-fm/ | Apple Music playlists as TV channels | Mac app | https://hertn.github.io/telly-fm/icon.png
 TVSnap | https://hertn.github.io/tvsnap/ | Android TV screenshots on Mac | Mac app | https://hertn.github.io/tvsnap/icon.png
 Nostalgia Desktop | https://hertn.github.io/nostalgia-desktop/ | Retro 2000s computer | Retro desktop | https://hertn.github.io/nostalgia-desktop/logo.svg
 Stremio Addon Order | https://hertn.github.io/stremio-addon-order/ | Reorder your Stremio addons | Stremio tool | https://hertn.github.io/stremio-addon-order/docs/icon.svg
-Apple Music Scripting | https://github.com/hertn/apple-music-scripting-skill | AI skill for safe Apple Music cleanups | AI skill | https://raw.githubusercontent.com/hertn/apple-music-scripting-skill/main/docs/icon.svg
 
-## Stremio
+## More
+### Stremio lists
 button: ADD
 Xmas List | https://hertn.github.io/christmas-movie-list/ | Christmas movies by mood | Movie list | https://hertn.github.io/christmas-movie-list/icon.svg
 Halloween List | https://hertn.github.io/halloween-movie-list/ | Horror and twist thrillers | Movie list | https://hertn.github.io/halloween-movie-list/icon.svg
 Childhood List | https://hertn.github.io/childhood-movie-list/ | 80s and 90s kids movies | Movie list | https://hertn.github.io/childhood-movie-list/icon.svg
 UK TV | https://hertn.github.io/uk-tv-list/ | iPlayer, ITVX and Channel 4 | TV list | https://hertn.github.io/uk-tv-list/icon.svg
 UK Comedy | https://hertn.github.io/uk-comedy-game-shows/ | Panel shows and quizzes | TV list | https://hertn.github.io/uk-comedy-game-shows/icon.svg
+
+### Claude skills
+button: GET
+Apple Music Scripting | https://github.com/hertn/apple-music-scripting-skill | Safe Apple Music library cleanups | AI skill | https://raw.githubusercontent.com/hertn/apple-music-scripting-skill/main/docs/icon.svg

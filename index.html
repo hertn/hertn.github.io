@@ -201,19 +201,22 @@ function parse(text) {
   for (const raw of text.split('\n')) {
     const line = raw.trim();
     if (!line || (line.startsWith('#') && !line.startsWith('##'))) continue;
+    if (line.startsWith('###') && sections.length) {  // a sub-heading: a new group inside the tab, with its own button word
+      sections[sections.length - 1].groups.push({title: line.slice(3).trim(), links: [], button: ''}); continue;
+    }
     if (line.startsWith('##')) {
       const [title, sub] = line.slice(2).split('|').map((x) => x.trim());
-      sections.push({title, sub: sub || '', links: [], show: [], button: ''}); continue;
+      sections.push({title, sub: sub || '', links: [], show: [], groups: [{title: '', links: [], button: ''}]}); continue;
     }
-    if (!sections.length) sections.push({title: '', sub: '', links: [], show: [], button: ''});
-    const cur = sections[sections.length - 1];
+    if (!sections.length) sections.push({title: '', sub: '', links: [], show: [], groups: [{title: '', links: [], button: ''}]});
+    const cur = sections[sections.length - 1], grp = cur.groups[cur.groups.length - 1];
     let m = line.match(/^show:\s*(\w+)/i);
     if (m) { cur.show.push(m[1].toLowerCase()); continue; }
     m = line.match(/^button:\s*(.+)$/i);
-    if (m) { cur.button = m[1].trim().slice(0, 8); continue; }
+    if (m) { grp.button = m[1].trim().slice(0, 8); continue; }
     if (/^style:/i.test(line)) continue;  // older files: every section now uses the same list
     const [name, url, desc, meta, pic] = line.split('|').map((x) => x.trim());
-    if (name && safeUrl(url)) cur.links.push({name, url, desc, meta, pic});
+    if (name && safeUrl(url)) { const l = {name, url, desc, meta, pic}; cur.links.push(l); grp.links.push(l); }
   }
   return sections.filter((s) => s.links.length || s.show.length);
 }
@@ -357,12 +360,17 @@ function render(sections) {
     tab.setAttribute('role', 'tab'); tab.setAttribute('aria-controls', id); panel.setAttribute('aria-labelledby', tab.id);
     if (s.show.includes('instagram')) panel.append(instagram());
     if (s.show.includes('youtube')) panel.append(youtube());
-    if (s.links.length) panel.append(list(s.links, s.button));
+    for (const g of s.groups) {
+      if (!g.links.length) continue;
+      if (g.title) panel.append(el('h2', 'group-h', g.title));
+      panel.append(list(g.links, g.button));
+    }
     tabs.append(tab); root.append(panel); panels.push({id, tab, panel});
   }
   let current = null;
   const placeLens = (tab) => { lens.style.width = tab.offsetWidth + 'px'; lens.style.transform = 'translateX(' + tab.offsetLeft + 'px)'; };
   const show = (id, opts = {}) => {
+    if (id === 'stremio') id = 'more';  // the Stremio tab became More (2026-12-06); keep old links working
     const pick = panels.find((p) => p.id === id) || panels[0];
     for (const p of panels) {
       const on = p === pick;
