@@ -5,7 +5,7 @@
 #
 # A section starts with ## and its title. Each section is one tab at the top of the page.
 # Each link is one line:   Name | link | description | label | picture
-#   description: one short line under the name
+#   description: up to two short lines under the name (about 45 letters fits on a phone)
 #   label: not shown at the moment, you can leave it empty
 # Only Name and link are needed. To skip a field, leave it empty:   Name | link | | | instagram
 # picture: a file in the photos folder (like photos/prints.jpg), a picture link,
@@ -27,7 +27,7 @@ Buy me a coffee | https://ko-fi.com/hertn |  |  | kofi
 
 ## Photos
 show: instagram
-Buy prints | https://hertniks.pixieset.com | Travel and street prints | Shop | photos/prints.jpg
+Buy prints | https://hertniks.pixieset.com | Buy prints of my travel and street photos | Shop | photos/prints.jpg
 Free stock photos | https://www.pexels.com/@hert | Use my photos for free on Pexels | Free on Pexels | photos/pexels.jpg
 Archived portfolio | https://hertniks.weebly.com/ | My older wildlife photos | Old wildlife | photos/portfolio.jpg
 
@@ -36,24 +36,24 @@ show: youtube
 
 ## Apps
 button: GET
-LiteTV | https://hertn.github.io/LiteTV/ | IPTV player for Android TV and Mac | IPTV player | https://hertn.github.io/LiteTV/icon.png
-DarkShed | https://hertn.github.io/darkshed/ | RAW photo editor | Photo editor | https://hertn.github.io/darkshed/icon.svg
-ChopPad | https://hertn.github.io/ChopPad-app/ | Pad sampler and beat maker | Beat maker | https://hertn.github.io/ChopPad-app/icon.png
-Telly FM | https://hertn.github.io/telly-fm/ | Apple Music playlists as TV radio | Mac app | https://hertn.github.io/telly-fm/icon.png
-TVSnap | https://hertn.github.io/tvsnap/ | Android TV screenshots on Mac | Mac app | https://hertn.github.io/tvsnap/icon.png
-FlipX | https://hertn.github.io/flipx/ | Flip screen for Fujifilm X cameras | Android app | https://hertn.github.io/flipx/icon.png
-Nostalgia Desktop | https://hertn.github.io/nostalgia-desktop/ | Retro 2000s computer | Retro desktop | https://hertn.github.io/nostalgia-desktop/logo.svg
-Stremio Addon Order | https://hertn.github.io/stremio-addon-order/ | Reorder your Stremio addons | Stremio tool | https://hertn.github.io/stremio-addon-order/docs/icon.svg
+LiteTV | https://hertn.github.io/LiteTV/ | Simple IPTV player for Android TV and Mac | IPTV player | https://hertn.github.io/LiteTV/icon.png
+DarkShed | https://hertn.github.io/darkshed/ | Free RAW photo editor that runs in your browser | Photo editor | https://hertn.github.io/darkshed/icon.svg
+ChopPad | https://hertn.github.io/ChopPad-app/ | Make beats from chopped songs on iPhone | Beat maker | https://hertn.github.io/ChopPad-app/icon.png
+Telly FM | https://hertn.github.io/telly-fm/ | Apple Music playlists as radio on your TV | Mac app | https://hertn.github.io/telly-fm/icon.png
+TVSnap | https://hertn.github.io/tvsnap/ | Android TV screenshots, saved to your Mac | Mac app | https://hertn.github.io/tvsnap/icon.png
+FlipX | https://hertn.github.io/flipx/ | A phone as flip screen for your Fujifilm X | Camera app | https://hertn.github.io/flipx/icon.png
+Nostalgia Desktop | https://hertn.github.io/nostalgia-desktop/ | A 1996 to 2005 computer in your browser | Retro desktop | https://hertn.github.io/nostalgia-desktop/logo.svg
+Stremio Addon Order | https://hertn.github.io/stremio-addon-order/ | Drag your Stremio addons into the order you want | Stremio tool | https://hertn.github.io/stremio-addon-order/docs/icon.svg
 
 ## More
 ### Stremio lists
 button: ADD
-Xmas List | https://hertn.github.io/christmas-movie-list/ | Christmas movies by mood | Movie list | https://hertn.github.io/christmas-movie-list/icon.svg
-Halloween List | https://hertn.github.io/halloween-movie-list/ | Horror and twist thrillers | Movie list | https://hertn.github.io/halloween-movie-list/icon.svg
-Childhood List | https://hertn.github.io/childhood-movie-list/ | 80s and 90s kids movies | Movie list | https://hertn.github.io/childhood-movie-list/icon.svg
-UK TV | https://hertn.github.io/uk-tv-list/ | iPlayer, ITVX and Channel 4 | TV list | https://hertn.github.io/uk-tv-list/icon.svg
-UK Comedy | https://hertn.github.io/uk-comedy-game-shows/ | Panel shows and quizzes | TV list | https://hertn.github.io/uk-comedy-game-shows/icon.svg
+Xmas List | https://hertn.github.io/christmas-movie-list/ | Christmas movies sorted by mood, right in Stremio | Movie list | https://hertn.github.io/christmas-movie-list/icon.svg
+Halloween List | https://hertn.github.io/halloween-movie-list/ | Horror and twisty thrillers, in Stremio | Movie list | https://hertn.github.io/halloween-movie-list/icon.svg
+Childhood List | https://hertn.github.io/childhood-movie-list/ | 80s and 90s kids movies, in Stremio | Movie list | https://hertn.github.io/childhood-movie-list/icon.svg
+UK TV | https://hertn.github.io/uk-tv-list/ | iPlayer, ITVX, Channel 4 and Dave shows | TV list | https://hertn.github.io/uk-tv-list/icon.svg
+UK Comedy | https://hertn.github.io/uk-comedy-game-shows/ | UK panel shows and comedy quizzes | TV list | https://hertn.github.io/uk-comedy-game-shows/icon.svg
 
 ### Claude skills
 button: GET
-Apple Music Scripting | https://github.com/hertn/apple-music-scripting-skill | Safe Apple Music library cleanups | AI skill | https://raw.githubusercontent.com/hertn/apple-music-scripting-skill/main/docs/icon.svg
+Apple Music Scripting | https://github.com/hertn/apple-music-scripting-skill | Claude skill for safe Apple Music cleanups | AI skill | https://raw.githubusercontent.com/hertn/apple-music-scripting-skill/main/docs/icon.svg
