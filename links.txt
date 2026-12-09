@@ -41,6 +41,7 @@ DarkShed | https://hertn.github.io/darkshed/ | RAW photo editor | Photo editor |
 ChopPad | https://hertn.github.io/ChopPad-app/ | Pad sampler and beat maker | Beat maker | https://hertn.github.io/ChopPad-app/icon.png
 Telly FM | https://hertn.github.io/telly-fm/ | Apple Music playlists as TV radio | Mac app | https://hertn.github.io/telly-fm/icon.png
 TVSnap | https://hertn.github.io/tvsnap/ | Android TV screenshots on Mac | Mac app | https://hertn.github.io/tvsnap/icon.png
+FlipX | https://hertn.github.io/flipx/ | Flip screen for Fujifilm X cameras | Android app | https://hertn.github.io/flipx/icon.png
 Nostalgia Desktop | https://hertn.github.io/nostalgia-desktop/ | Retro 2000s computer | Retro desktop | https://hertn.github.io/nostalgia-desktop/logo.svg
 Stremio Addon Order | https://hertn.github.io/stremio-addon-order/ | Reorder your Stremio addons | Stremio tool | https://hertn.github.io/stremio-addon-order/docs/icon.svg
 
