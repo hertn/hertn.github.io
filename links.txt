@@ -38,9 +38,9 @@ show: youtube
 button: GET
 LiteTV | https://hertn.github.io/LiteTV/ | Simple IPTV player for Android TV and Mac | IPTV player | https://hertn.github.io/LiteTV/icon.png
 DarkShed | https://hertn.github.io/darkshed/ | RAW photo editor for Mac, PC, iPad and iPhone | Photo editor | https://hertn.github.io/darkshed/icon.svg
+FlipX | https://hertn.github.io/flipx/ | Android phone as flip screen for Fujifilm X | Camera app | https://hertn.github.io/flipx/icon.png
 ChopPad | https://hertn.github.io/ChopPad-app/ | Make beats from chopped songs on iPhone and iPad | Beat maker | https://hertn.github.io/ChopPad-app/icon.png
 Telly FM | https://hertn.github.io/telly-fm/ | Mac app: your playlists as radio on any TV | Mac app | https://hertn.github.io/telly-fm/icon.png
-FlipX | https://hertn.github.io/flipx/ | Android phone as flip screen for Fujifilm X | Camera app | https://hertn.github.io/flipx/icon.png
 TVSnap | https://hertn.github.io/tvsnap/ | Android TV screenshots, saved to your Mac | Mac app | https://hertn.github.io/tvsnap/icon.png
 Nostalgia Desktop | https://hertn.github.io/nostalgia-desktop/ | A 1996 to 2005 computer in any web browser | Retro desktop | https://hertn.github.io/nostalgia-desktop/logo.svg
 Stremio Addon Order | https://hertn.github.io/stremio-addon-order/ | Reorder Stremio addons, in any web browser | Stremio tool | https://hertn.github.io/stremio-addon-order/docs/icon.svg
