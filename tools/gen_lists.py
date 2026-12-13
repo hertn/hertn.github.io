@@ -26,8 +26,8 @@ LISTS = [
        c1='#ff5e9c', c2='#6d3fe0', short='UK Comedy &amp; Game Shows'),
   dict(repo='uk-tv-list', h1="Hert's UK TV", kw='UK TV shows for Stremio',
        title="UK TV for Stremio: BBC iPlayer, ITVX, Channel 4, U&amp;Dave",
-       desc='UK-made shows streaming now on BBC iPlayer, ITVX, Channel 4 and U&Dave, as a Stremio addon. Sorted by genre, newest episodes first, updated every week.',
-       lede='<strong>UK-made TV shows</strong> streaming right now on <strong>BBC iPlayer, ITVX, Channel 4 and U&amp;Dave</strong>, as Stremio catalogs. Sorted by genre, newest episodes first, and updated every week.',
+       desc='UK-made shows streaming now on BBC iPlayer, ITVX, Channel 4 and U&Dave, as a Stremio addon. Sorted by genre, newest episodes first, updated every week, with a Christmas section every December.',
+       lede='<strong>UK-made TV shows</strong> streaming right now on <strong>BBC iPlayer, ITVX, Channel 4 and U&amp;Dave</strong>, as Stremio catalogs. Sorted by genre, newest episodes first, and updated every week. From mid-November to early January each catalog also has a <strong>Christmas</strong> section: the shows with Christmas episodes, each opening to just those episodes, plus Christmas films under Movies.',
        c1='#3b6fe0', c2='#c8283c', short='UK TV'),
 ]
 
