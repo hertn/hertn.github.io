@@ -5,7 +5,7 @@
 import os, re, html, sys
 H = os.path.expanduser('~')
 GRID = '<svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><rect x="13" y="13" width="8" height="8" rx="2"/></svg>'
-HUB_NAV = f'<nav class="hub wrap" aria-label="More by hertn"><a href="https://hertn.github.io/">{GRID} All projects by hertn</a></nav>'
+HUB_NAV = f'<nav class="hub wrap" aria-label="More by hertn"><a href="https://hertn.github.io/" target="_blank" rel="noopener">{GRID} All projects by hertn</a></nav>'
 CSS = '''
 /* screenshots: one big picture, arrows, and a strip of thumbnails under it */
 .gal.wrap{padding-top:40px}
