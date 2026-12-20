@@ -58,3 +58,4 @@ UK Comedy | https://hertn.github.io/uk-comedy-game-shows/ | UK panel shows and c
 ### Claude skills
 button: GET
 MP3 Librarian | https://hertn.github.io/mp3-librarian/ | Tidy your MP3 library: metadata, art, folders, playlists | AI skill | https://hertn.github.io/mp3-librarian/icon.svg
+Office Mod | https://hertn.github.io/office-mod/ | Your Claude subagents in numbered cubicles | Claude mod | https://hertn.github.io/office-mod/icon.svg
