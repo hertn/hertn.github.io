@@ -11,7 +11,7 @@ LISTS = [
        c1='#34c759', c2='#14672f', short='Xmas List'),
   dict(repo='halloween-movie-list', h1="Hert's Halloween List", kw='Halloween and horror movies for Stremio',
        title="Halloween Horror Movies for Stremio: Hert's Halloween List",
-       desc='A hand-picked list of 162 Halloween movies for Stremio: classic horror, slashers, thrillers, monsters, horror comedy and family frights, 2006 and earlier.',
+       desc='A hand-picked list of 162 Halloween movies for Stremio: classic horror, slashers, thrillers, monsters, horror comedy and family frights.',
        lede='162 films picked by hand: Hitchcock, slashers, the supernatural, twist thrillers, monsters and zombies, horror comedy and family-friendly frights, and more.',
        c1='#ff9f43', c2='#c2410c', short='Halloween List'),
   dict(repo='childhood-movie-list', h1="Hert's Childhood List", kw='80s and 90s childhood movies for Stremio',
