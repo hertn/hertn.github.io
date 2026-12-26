@@ -38,6 +38,7 @@ show: youtube
 ### Entertainment
 button: GET
 LiteTV | https://hertn.github.io/LiteTV/ | Simple IPTV player for Android TV and Mac | IPTV player | https://hertn.github.io/LiteTV/icon.png
+Skinny Launcher | https://hertn.github.io/skinny-launcher/ | Android TV launcher with real skins | TV launcher | https://hertn.github.io/skinny-launcher/icon.png
 Telly FM | https://hertn.github.io/telly-fm/ | Mac app: your playlists as radio on any TV | Mac app | https://hertn.github.io/telly-fm/icon.png
 
 ### Creative
